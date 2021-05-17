@@ -1,0 +1,9 @@
+By default, frames are created in "single" mode (probably better called "normal"). As someone reads your comic, as they come to one of those frames, the frame is positioned so that it is completely visible on the screen, with a little bit of buffer room around all sides.
+
+If the screen shape and the frame shape match (let's say they're both wide, or both tall), that "normal" buffer is uniform around the sides of frame. If, however, the shapes don't match, one direction will have a bigger buffer than the other one. For instance, a wide frame on a tall screen will have a much bigger buffer on the top and bottom than on the left and right. Sometimes this is exactly what you want, since it's the only way to make sure the whole frame area is visible on every screen.
+
+If you want more control, though, you can switch the frame to "dual" mode (probably better called "key/bleed"). Now each frame has two outlines, not just one. The outer outline is the "bleed" area, and the inner outline is the "key" area. When a reader comes to a "key/bleed" frame, it is positioned on their screen so that the "bleed" area completely fills the screen, cutting off portions of the area if needed, so there's no extra blank space around it. Furthermore it makes sure the entirety of the "key" area is visible, with none of it cut off. 
+
+A common case would be a large establishing shot with a character and a speech balloon in one section. On a screen that accommodated the entire establishing shot, you'd see the whole thing, but on a screen where it doesn't fit, we make sure the key information (the character and speech balloon) is seen. This allows a more dynamic presentation that supports a variety of screen shapes (e.g. desktop versus phones), but still retains all the key information you want the reader to see.
+
+It may take a bit of practice to make best use of both frame modes. You'll need to save your comic and view it on several screen shapes to see how it behaves.
